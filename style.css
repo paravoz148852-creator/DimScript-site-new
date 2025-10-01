@@ -1,0 +1,321 @@
+body {
+  background: #0e0e0e;
+  color: #00ff88;
+  font-family: monospace;
+  padding: 20px;
+  margin: 0;
+}
+textarea {
+  width: 100%;
+  height: 180px;
+  background: #111;
+  color: #0f0;
+  border: 1px solid #00ff88;
+  padding: 10px;
+  resize: vertical;
+  box-sizing: border-box;
+}
+button {
+  background: #00ff88;
+  color: #000;
+  padding: 10px 20px;
+  font-weight: bold;
+  border: none;
+  margin-top: 10px;
+  cursor: pointer;
+  margin-right: 10px;
+}
+.custom-btn {
+  background: #00ccff;
+  color: black;
+  border: none;
+  padding: 5px 15px;
+  position: absolute;
+  cursor: pointer;
+  font-size: 14px;
+  white-space: nowrap;
+}
+#output {
+  margin-top: 20px;
+  background: #111;
+  padding: 10px;
+  border: 1px dashed #00ff88;
+  min-height: 200px;
+  position: relative;
+  overflow: hidden;
+}
+canvas {
+  margin-top: 10px;
+  background: #000;
+}
+#backBtn {
+  display: none;
+}
+#imageManager {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.9);
+  z-index: 1000;
+  padding: 20px;
+  overflow-y: auto;
+  box-sizing: border-box;
+}
+#imageManagerContent {
+  max-width: 800px;
+  margin: 0 auto;
+  background: #111;
+  padding: 20px;
+  border: 1px solid #00ff88;
+  box-sizing: border-box;
+}
+.image-thumbnail {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  margin: 10px;
+  border: 1px solid #00ff88;
+  cursor: pointer;
+}
+.video-thumbnail {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  margin: 10px;
+  border: 1px solid #00ccff;
+  cursor: pointer;
+}
+.image-container {
+  display: inline-block;
+  position: relative;
+}
+.image-delete-btn {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  background: red;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+#imageManager h2 {
+  color: #00ff88;
+}
+#imageManager button {
+  margin: 10px 0;
+}
+#fileInput {
+  display: none;
+}
+.dimscript-text {
+  position: absolute;
+  color: #00ff88;
+  font-family: monospace;
+}
+.dimscript-nail {
+  position: absolute;
+  width: 5px;
+  height: 5px;
+  background: #ff0000;
+  border-radius: 50%;
+}
+.dimscript-circle {
+  position: absolute;
+  border-radius: 50%;
+}
+.dimscript-rect {
+  position: absolute;
+}
+.dimscript-line {
+  position: absolute;
+  transform-origin: 0 0;
+}
+.dimscript-image {
+  position: absolute;
+  transform-origin: center;
+}
+.dimscript-video {
+  position: absolute;
+  transform-origin: center;
+  max-width: 300px;
+  max-height: 200px;
+}
+.dimscript-particle {
+  position: absolute;
+  pointer-events: none;
+  border-radius: 50%;
+}
+
+/* Стили для сообщества */
+#community {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.95);
+  z-index: 1001;
+  padding: 20px;
+  overflow-y: auto;
+  box-sizing: border-box;
+}
+
+#communityContent {
+  max-width: 900px;
+  margin: 0 auto;
+  background: #111;
+  padding: 20px;
+  border: 2px solid #00ff88;
+  border-radius: 10px;
+  box-sizing: border-box;
+}
+
+#community h2 {
+  color: #00ff88;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+#publishSection {
+  margin-bottom: 30px;
+  padding: 20px;
+  border: 1px solid #00ccff;
+  border-radius: 5px;
+}
+
+#projectsList {
+  margin-top: 20px;
+}
+
+.community-project {
+  transition: all 0.3s ease;
+  border: 1px solid #00ff88;
+  padding: 15px;
+  margin: 10px 0;
+  background: #111;
+}
+
+.community-project:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 255, 136, 0.3);
+}
+
+#community button {
+  margin: 5px;
+}
+
+#community input, #community textarea {
+  font-family: monospace;
+  background: #111;
+  color: #00ff88;
+  border: 1px solid #00ff88;
+  padding: 8px;
+  margin: 5px;
+  box-sizing: border-box;
+}
+
+#community input[type="text"] {
+  width: 100%;
+  max-width: 300px;
+}
+
+#community textarea {
+  width: 100%;
+  height: 60px;
+}
+
+/* Адаптивность для мобильных устройств */
+@media (max-width: 768px) {
+  body {
+    padding: 10px;
+  }
+  
+  textarea {
+    height: 120px;
+  }
+  
+  button {
+    padding: 8px 16px;
+    margin-right: 5px;
+    margin-bottom: 5px;
+    font-size: 14px;
+    width: auto;
+    box-sizing: border-box;
+  }
+  
+  #communityContent,
+  #imageManagerContent {
+    padding: 15px;
+    margin: 10px;
+  }
+  
+  #community input[type="text"] {
+    width: 100%;
+  }
+  
+  .image-thumbnail,
+  .video-thumbnail {
+    width: 100px;
+    height: 100px;
+  }
+  
+  .community-project {
+    padding: 10px;
+  }
+  
+  .custom-btn {
+    padding: 8px 12px;
+    font-size: 14px;
+  }
+  
+  .dimscript-video {
+    max-width: 200px;
+    max-height: 150px;
+  }
+}
+
+/* Анимации */
+@keyframes pulse {
+  0% { opacity: 1; }
+  50% { opacity: 0.7; }
+  100% { opacity: 1; }
+}
+
+.loading {
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes slideIn {
+  from { transform: translateY(-20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+#communityContent,
+#imageManagerContent {
+  animation: slideIn 0.3s ease-out;
+}
+
+/* Стили для скроллбара */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #111;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #00ff88;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #00cc66;
+}
